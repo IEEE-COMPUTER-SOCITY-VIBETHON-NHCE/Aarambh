@@ -1,0 +1,6 @@
+2026-02-27 14:31 | vs | 23 | AI & Machine Learning | Spam Email Classifier | HRI:50% | Tech:5 | Logic:5 | Comm:5 | Conf:5
+2026-02-27 14:42 | chitra | 33 | AI & Machine Learning | Spam Email Classifier | HRI:0% | Tech:0 | Logic:0 | Comm:0 | Conf:2
+2026-02-27 14:43 | aahaana | 66 | AI & Machine Learning | Spam Email Classifier | HRI:0% | Tech:0 | Logic:0 | Comm:0 | Conf:0
+2026-02-27 14:55 | CHITRA | 3424 | AI & Machine Learning | Student Performance Predictor | HRI:80% | Tech:8 | Logic:9 | Comm:8 | Conf:7
+2026-02-27 15:03 | varsha | 1NH24CS | Computer Science | Mini Search Engine | HRI:85% | Tech:8 | Logic:7 | Comm:9 | Conf:8
+2026-02-27 16:26 | varsha | 1NH24CS230 | Computer Science | File Organizer Script | HRI:80% | Tech:8 | Logic:7 | Comm:9 | Conf:6
