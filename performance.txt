@@ -4,3 +4,4 @@
 2026-02-27 14:55 | CHITRA | 3424 | AI & Machine Learning | Student Performance Predictor | HRI:80% | Tech:8 | Logic:9 | Comm:8 | Conf:7
 2026-02-27 15:03 | varsha | 1NH24CS | Computer Science | Mini Search Engine | HRI:85% | Tech:8 | Logic:7 | Comm:9 | Conf:8
 2026-02-27 16:26 | varsha | 1NH24CS230 | Computer Science | File Organizer Script | HRI:80% | Tech:8 | Logic:7 | Comm:9 | Conf:6
+2026-02-28 08:46 | varsha | 234 | Computer Science | File Organizer Script | HRI:20% | Tech:2 | Logic:1 | Comm:3 | Conf:8
